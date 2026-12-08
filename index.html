@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy policy for Music Offline Player MP3</title>
+  <link rel="canonical" href="https://krixoko.github.io/musicofflineplayer-privacy/">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/musicofflineplayer-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/musicofflineplayer-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/musicofflineplayer-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FFFFFF;
+      --fg: #111111;
+      --muted: #5E5E63;
+      --accent: #1A4BE0;
+      --hairline: rgba(17, 17, 17, 0.12);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D0E11;
+        --fg: #F2F2F3;
+        --muted: #A3A4AB;
+        --accent: #7C95FF;
+        --hairline: rgba(255, 255, 255, 0.12);
+      }
+    }
+    body { max-width: 46rem; margin: 2.5rem auto; padding: 0 1.25rem 3rem; background: var(--bg); color: var(--fg); }
+    nav { display: flex; justify-content: flex-end; padding-bottom: 1rem; border-bottom: 1px solid var(--hairline); margin-bottom: 1.75rem; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="de.html" hreflang="de">Deutsch</a></nav>
+<main>
+  <h1>Privacy policy for Music Offline Player MP3</h1>
+  <p class="meta">Last updated 8 December 2026</p>
+
+  <h2>Controller and contact</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Germany<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Your music stays on your device</h2>
+  <p>Music Offline Player MP3 plays audio files that are already stored on your Android device. It reads their titles, artists, albums, durations, folders, cover art and embedded lyrics through Android's media library and plays them on the device. No music file, song list or listening history is uploaded or sent to the developer, and there is no user account.</p>
+  <p>The app stores your playlists, favorites, play counts and listening stats, the current queue, the position in long tracks (audiobooks, podcasts), your last eight searches, hidden songs and folders, imported lyrics files and your settings (skin, theme, equalizer, sleep timer options) only in private app storage on your device. If Android backup is switched on for your Google account, Android may include the settings in the device backup that Google stores for you.</p>
+  <p>Files you choose yourself, for example an .lrc lyrics file or an M3U playlist to import or export, are opened only through the Android file picker and only when you ask for it.</p>
+
+  <h2>Permissions used on device</h2>
+  <ul>
+    <li><strong>Music and audio (<code>READ_MEDIA_AUDIO</code>; on Android 12 and older <code>READ_EXTERNAL_STORAGE</code>):</strong> to find and play the audio files on your device. Without it the library stays empty.</li>
+    <li><strong>Foreground service, wake lock and notifications (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code>):</strong> keep music playing with the screen off or in another app, and show the playback controls in the notification and on the lock screen.</li>
+    <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only by Google AdMob, the Google User Messaging Platform (UMP) and Google Play Billing. Playback itself works offline.</li>
+    <li><strong>Deleting songs:</strong> when you choose <em>Delete from device</em>, Android asks you to confirm before a file is removed.</li>
+  </ul>
+
+  <h2>Advertising and consent</h2>
+  <p>The free version shows one anchored adaptive Google AdMob banner under the library lists, never in the player, the queue or the equalizer, and no full-screen ads. Google may process IP addresses, approximate location, device or advertising identifiers, ad interactions and diagnostics to deliver, measure and protect ads. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+  <p>The Google User Messaging Platform checks on startup whether consent is required in your region. Ads are requested only after that check allows it (Article 6(1)(a) GDPR where consent applies). Where privacy options apply, you can review or withdraw your choices at any time under <strong>Settings → Privacy choices</strong>.</p>
+
+  <h2>One-time purchase (Remove ads)</h2>
+  <p>Google Play processes the optional one-time purchase <em>Remove ads</em> (<code>remove_ads</code>) through your Google Play account. Music Offline Player MP3 receives only the purchase confirmation and entitlement status needed to remove the banner (Article 6(1)(b) GDPR). Payment details stay with Google Play.</p>
+
+  <h2>Deletion, children and your rights</h2>
+  <p>You can delete playlists in the app at any time, or remove all app data by clearing the app's storage or uninstalling it. Your music files are not affected by that. Music Offline Player MP3 is not directed at children under 13 (or the applicable local minimum age).</p>
+  <p>GitHub Pages hosts this page and processes technical connection data such as IP addresses; this page uses no analytics or advertising scripts. If you email the controller, your address and message are used only to answer your request. Under the GDPR you have the right of access, rectification, erasure, restriction, data portability, objection and to lodge a complaint with a supervisory authority.</p>
+</main>
+</body>
+</html>

@@ -54,13 +54,15 @@
   <h2>Your music stays on your device</h2>
   <p>Music Offline Player MP3 plays audio files that are already stored on your Android device. It reads their titles, artists, albums, durations, folders, cover art and embedded lyrics through Android's media library and plays them on the device. No music file, song list or listening history is uploaded or sent to the developer, and there is no user account.</p>
   <p>The app stores your playlists, favorites, play counts and listening stats, the current queue, the position in long tracks (audiobooks, podcasts), your last eight searches, hidden songs and folders, imported lyrics files and your settings (skin, theme, equalizer, sleep timer options) only in private app storage on your device. If Android backup is switched on for your Google account, Android may include your settings, the queue and your recent searches in the device backup that Google stores for you. From version 1.1.0 this backup also holds your playlists, favorites, play counts and hidden songs, together with the title, artist and file path of those songs, so that they find their files again on a new phone. The music files themselves are never part of it.</p>
-  <p>Files you choose yourself, for example an .lrc lyrics file or an M3U playlist to import or export, are opened only through the Android file picker and only when you ask for it.</p>
+  <p>Files you choose yourself, for example an .lrc lyrics file, an M3U playlist or a backup file of your playlists, favorites, play counts, hidden songs and settings to import or export, are opened only through the Android file picker and only when you ask for it.</p>
 
   <h2>Permissions used on device</h2>
   <ul>
     <li><strong>Music and audio (<code>READ_MEDIA_AUDIO</code>; on Android 12 and older <code>READ_EXTERNAL_STORAGE</code>):</strong> to find and play the audio files on your device. Without it the library stays empty.</li>
     <li><strong>Foreground service, wake lock and notifications (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code>):</strong> keep music playing with the screen off or in another app, and show the playback controls in the notification and on the lock screen.</li>
     <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only by Google AdMob, the Google User Messaging Platform (UMP) and Google Play Billing. Playback itself works offline.</li>
+    <li><strong>Changing system settings (<code>WRITE_SETTINGS</code>, optional):</strong> only when you choose <em>Use as phone sound</em> on a song. The app then copies that song into your phone’s ringtone, notification or alarm folder and sets it as the sound. Without the permission everything else works.</li>
+    <li><strong>Editing tags and lyrics:</strong> when you choose <em>Edit tags</em>, Android asks you to allow the change before the app writes the title, artist, album, cover and similar tags into the audio file itself. Nothing leaves your device.</li>
     <li><strong>Deleting songs:</strong> when you choose <em>Delete from device</em>, Android asks you to confirm before a file is removed.</li>
   </ul>
 
